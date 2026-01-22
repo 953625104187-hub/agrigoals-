@@ -1,0 +1,361 @@
+﻿Mood,Plant Name,Benefit,Growth,Soil,Sunlight,Watering,Fertilization Type
+Helpless,Basil,Reduces stress and anxiety,fast,well-drained,full sunlight,Keep soil evenly moist,Organic
+Listless,Mint,Improves focus and provides energy,fast,well-drained,partial sunlight,Keep soil consistently moist,Balanced
+Distraught,Peace Lily,Cleans air and adds calm vibes,moderate,well-drained,indirect sunlight,Water when soil feels dry,Balanced
+Confused,Thyme,Boosts mood and reduces fatigue,moderate,sandy,full sunlight,Let soil dry between watering,Organic
+Tired,Aloe Vera,Improves air quality and boosts energy,slow,sandy,indirect sunlight,Water weekly,Balanced
+Disheartened,Lavender,Reduces anxiety and improves sleep,moderate,sandy,full sunlight,Let soil dry between watering,No
+Happy,Rose of Sharon,Symbolizes joy and good fortune,moderate,moist,full sunlight,Regular watering,Balanced
+Afraid,Cactus,Provides stability and resilience,slow,sandy,full sunlight,Let soil dry between watering,Low-nitrogen
+Weird,Jade Plant,Brings good luck and financial prosperity,slow,sandy,indirect sunlight,Water when soil is dry,Low-nitrogen
+Deprived,Monstera,"Adds lush, tropical energy to a space",moderate,well-drained,indirect sunlight,Water weekly,No
+Anxious,Snake Plant,Fresh oxygen and low maintenance,slow,well-drained,indirect sunlight,Water when soil is dry,No
+Stressed,Lavender,Reduces anxiety and improves sleep,moderate,sandy,full sunlight,Let soil dry between watering,No
+Content,Spider Plant,Improves air quality and is easy to care for,moderate,loamy,indirect sunlight,Keep soil slightly moist,Balanced
+Excited,Orchids,"Symbolizes luxury, beauty, and strength",moderate,well-drained,indirect sunlight,Water weekly,Balanced
+Joyful,Cilantro,"Adds a fresh, vibrant scent to a space",fast,well-drained,full sunlight,Keep soil moist,Balanced
+Calm,Fern (Boston),"Creates a peaceful, serene atmosphere",moderate,well-drained,indirect sunlight,Water when topsoil is dry,Organic
+Energetic,Dill,Enhances mental clarity and provides a refreshing scent,moderate,sandy,full sunlight,Keep soil moist,Balanced
+Sad,Peace Lily,Cleans air and adds calm vibes,moderate,well-drained,indirect sunlight,Water when soil feels dry,Balanced
+Relaxed,Bamboo Palm,Filters the air and creates a tranquil environment,slow,well-drained,indirect sunlight,Water weekly,Balanced
+Hopeful,Money Plant,Symbolizes good fortune and prosperity,moderate,well-drained,indirect sunlight,Water when topsoil is dry,Balanced
+Lonely,English Ivy,"Can be trained to grow in various shapes, offering companionship",moderate,loamy,partial sunlight,Let soil dry between watering,Balanced
+Peaceful,Rosemary,Helps improve memory and concentration,moderate,well-drained,full sunlight,Let soil dry between watering,No
+Confident,Yucca,Symbolizes strength and resilience,slow,sandy,full sunlight,Water when soil is dry,No
+Creative,African Violet,Symbolizes creativity and a peaceful atmosphere,slow,well-drained,indirect sunlight,Water from the bottom,Balanced
+Grateful,Fiddle-leaf Fig,Adds a statement of elegance to a room,moderate,well-drained,indirect sunlight,Water when topsoil is dry,Balanced
+Inspired,Rubber Plant,Purifies the air and adds a bold visual element,moderate,well-drained,indirect sunlight,Water when topsoil is dry,Balanced
+Playful,Air Plants,Are easy to care for and can be arranged in creative ways,slow,loamy,indirect sunlight,Mist frequently,Low-nitrogen
+Serene,Philodendron,"Creates a calming, lush environment",moderate,well-drained,indirect sunlight,Water weekly,Balanced
+Thoughtful,Ginkgo,Represents endurance and longevity,slow,loamy,full sunlight,Water when topsoil is dry,Balanced
+Content,Grape Hyacinth,Symbolizes joy and commitment,fast,loamy,full sunlight,Keep soil consistently moist,Organic
+Focused,Guar,Is a fast-growing plant that provides a sense of accomplishment,fast,sandy,full sunlight,Water when soil is dry,No
+Calm,Gumwood Tree,Provides shade and a sense of stability,moderate,loamy,partial sunlight,Water when soil is dry,Organic
+Nostalgic,Goldenrods,Bring a touch of the wild outdoors inside,moderate,loamy,full sunlight,Keep soil moist,Organic
+Peaceful,Goldenseal,Has medicinal properties and adds a touch of nature,slow,moist,partial sunlight,Keep soil moist,Balanced
+Amused,Heliopsis,A cheerful plant that symbolizes happiness,moderate,loamy,full sunlight,Keep soil moist,No
+Curious,Henbane,Is an ancient herb with a mysterious history,moderate,loamy,full sunlight,Water when soil feels dry,Organic
+Adventurous,Heracleum (Cow Parsnip),"Has a bold, adventurous presence",fast,loamy,partial sunlight,Keep soil moist,Balanced
+Sleepy,Hops Vine,Is known for its calming properties and use in brewing,fast,well-drained,full sunlight,Keep soil moist,Low-nitrogen
+Resilient,Indian Grass,"Is a tough, resilient plant",moderate,loamy,full sunlight,Water when soil is dry,Low-nitrogen
+Strong,Islander (Agave),"A strong, drought-resistant plant",slow,well-drained,full sunlight,Let soil dry between watering,No
+Steadfast,Ironwood,Represents strength and endurance,slow,loamy,full sunlight,Water when soil is dry,Organic
+Grounded,Jerusalem Artichoke,A root vegetable that provides a sense of being grounded,fast,loamy,full sunlight,Water when soil is dry,Balanced
+Inspired,Larkspur,Symbolizes an open heart and a passionate spirit,moderate,loamy,partial sunlight,Keep soil moist,Balanced
+Elegant,Laelia Orchid,Represents elegance and beauty,slow,well-drained,indirect sunlight,Keep soil consistently moist,No
+Soft,Lamb's Ear,"Has a soft, velvety texture",moderate,sandy,partial sunlight,Keep soil slightly moist,No
+Cheerful,English Lavender,"A cheerful, fragrant plant",moderate,well-drained,full sunlight,Let soil dry between watering,No
+Joyful,Lemon Balm,"Has a fresh, citrusy scent and a calming effect",fast,well-drained,partial sunlight,Keep soil moist,Organic
+Thoughtful,Lily of the Valley,Symbolizes humility and a return to happiness,moderate,moist,partial sunlight,Keep soil consistently moist,No
+Gentle,Lady's Mantle,"Is known for its gentle, soothing properties",moderate,well-drained,partial sunlight,Water weekly,Balanced
+Vibrant,Marigolds,Symbolize passion and creativity,moderate,well-drained,full sunlight,Let soil dry between watering,No
+Energetic,Mexican Hat Plant,"Has a unique, energetic appearance",fast,sandy,full sunlight,Water when soil is dry,Low-nitrogen
+Sweet,Moonflower,Blooms at night and has a sweet fragrance,fast,well-drained,full sunlight,Water when topsoil is dry,Balanced
+Adventurous,Mountain Mint,"Has a strong, adventurous scent",fast,loamy,partial sunlight,Keep soil moist,Organic
+Calm,Mulberry Tree,Provides shade and a sense of peace,fast,loamy,full sunlight,Water when soil is dry,Balanced
+Curious,Mugwort,Has a rich history in folklore,moderate,sandy,full sunlight,Water when topsoil is dry,No
+Resilient,Nandina,"Is a tough, resilient shrub",moderate,loamy,full sunlight,Water weekly,Low-nitrogen
+Calm,Nightshade,A mysterious plant known for its calming effect,slow,well-drained,partial sunlight,Water when soil feels dry,Organic
+Peaceful,Olive Tree,Symbolizes peace and friendship,slow,well-drained,full sunlight,Let soil dry between watering,No
+Gentle,Orange Jasmine,"Has a sweet, gentle fragrance",slow,sandy,indirect sunlight,Water when topsoil is dry,Balanced
+Happy,Orange Trees,Symbolize good luck and happiness,moderate,well-drained,full sunlight,Water weekly,Balanced
+Playful,Peonies,"Symbolize romance, prosperity, and good fortune",slow,loamy,full sunlight,Water when topsoil is dry,No
+Grateful,Periwinkle,Symbolizes friendship and loyalty,fast,loamy,partial sunlight,Keep soil moist,Low-nitrogen
+Creative,Pigweed,Is a creative and fast-growing plant,fast,sandy,full sunlight,Keep soil moist,Organic
+Vibrant,Pincushion Flower,Is known for its vibrant colors,moderate,loamy,full sunlight,Water when topsoil is dry,Balanced
+Focused,Poppies,Symbolize remembrance and peace,moderate,well-drained,full sunlight,Water when soil is dry,No
+Content,Princess Tree,"Is a fast-growing, impressive tree",fast,well-drained,full sunlight,Keep soil moist,Balanced
+Serene,Queen Anne's Lace,"Has a delicate, serene appearance",moderate,loamy,full sunlight,Water when soil feels dry,No
+Inspired,Quince,"Is a beautiful, fragrant fruit tree",slow,well-drained,full sunlight,Water weekly,Balanced
+Resilient,Rattlesnake Plantain,A resilient plant that grows in various conditions,moderate,moist,partial sunlight,Keep soil consistently moist,No
+Strong,Red Clover,"Is a strong, nitrogen-fixing plant",fast,well-drained,full sunlight,Keep soil moist,Low-nitrogen
+Joyful,Roses,Symbolize love and beauty,moderate,loamy,full sunlight,Water when topsoil is dry,Organic
+Hopeful,Saffron Crocus,"The source of saffron, symbolizing hope",moderate,sandy,full sunlight,Water when soil feels dry,No
+Peaceful,Sage,Is known for its cleansing and calming properties,moderate,sandy,full sunlight,Let soil dry between watering,No
+Calm,Sandwort,"A low-growing, calming plant",slow,sandy,partial sunlight,Water when soil is dry,Balanced
+Determined,Sassafras,Is a determined tree that grows in various soils,fast,loamy,full sunlight,Keep soil moist,No
+Free,Sea Holly,A coastal plant that symbolizes freedom,moderate,sandy,full sunlight,Let soil dry between watering,Low-nitrogen
+Grateful,Serviceberry,Provides delicious fruit and beautiful flowers,moderate,moist,full sunlight,Keep soil consistently moist,Organic
+Strong,Sheep Sorrel,"A strong, resilient herb",fast,loamy,partial sunlight,Water when soil is dry,Balanced
+Relaxed,Skullcap,Is known for its relaxing and calming properties,moderate,moist,partial sunlight,Keep soil moist,No
+Humble,Skunk Cabbage,A unique plant that signals the start of spring,slow,moist,partial sunlight,Keep soil consistently moist,Organic
+Quiet,Solomon's Seal,"A quiet, graceful plant for shady gardens",slow,loamy,indirect sunlight,Keep soil moist,No
+Resilient,Speedwell,A resilient groundcover plant,moderate,sandy,full sunlight,Let soil dry between watering,Balanced
+Calm,Spiderwort,"A low-maintenance, calming plant",moderate,loamy,partial sunlight,Water weekly,No
+Strong,Spikenard,"A strong, aromatic plant",moderate,moist,indirect sunlight,Keep soil moist,Low-nitrogen
+Determined,Starflower,"A determined, star-shaped flower",slow,well-drained,indirect sunlight,Water when topsoil is dry,Balanced
+Peaceful,Star of Bethlehem,"A peaceful, white flower",fast,sandy,full sunlight,Water when topsoil is dry,Organic
+Cheerful,Sunflower,Symbolizes happiness and adoration,fast,loamy,full sunlight,Keep soil moist,Balanced
+Vibrant,Sweet Corn,A vibrant and delicious plant,fast,sandy,full sunlight,Water when soil is dry,No
+Gentle,Sweet Fern,"A gentle, fragrant shrub",moderate,loamy,partial sunlight,Keep soil consistently moist,No
+Calm,Sweet Grass,"A sacred plant with a sweet, calming fragrance",slow,moist,partial sunlight,Keep soil moist,Balanced
+Hopeful,Sweetgum,A beautiful tree that symbolizes hope,fast,loamy,full sunlight,Water when topsoil is dry,Organic
+Content,Sweet Woodruff,"A low-growing, content plant",moderate,loamy,indirect sunlight,Water weekly,Low-nitrogen
+Strong,Sycamore Tree,"A strong, majestic tree",fast,sandy,full sunlight,Water when soil feels dry,Organic
+Free,Tamarind,"A free-growing, tropical tree",fast,well-drained,full sunlight,Let soil dry between watering,Balanced
+Grateful,Tartarian Honeysuckle,A grateful and easy-to-grow shrub,moderate,loamy,full sunlight,Water when topsoil is dry,No
+Strong,Thistle,"A strong, resilient plant",moderate,well-drained,full sunlight,Water when soil is dry,No
+Calm,Toad Lily,"A unique, calming flower",slow,moist,indirect sunlight,Keep soil consistently moist,Balanced
+Happy,Tomato,"A happy, productive plant",fast,well-drained,full sunlight,Water when topsoil is dry,Organic
+Excited,Touch-me-not,"A plant that moves when touched, creating excitement",fast,moist,partial sunlight,Keep soil moist,Balanced
+Grateful,Tree of Heaven,A fast-growing tree that provides shade,fast,well-drained,full sunlight,Water when topsoil is dry,No
+Gentle,Trumpet Creeper,"A gentle, climbing vine",fast,well-drained,full sunlight,Keep soil moist,No
+Inspired,Tuberose,A fragrant flower that inspires creativity,slow,sandy,partial sunlight,Water when topsoil is dry,Balanced
+Serene,Tulip Tree,"A serene, beautiful tree",fast,loamy,full sunlight,Water when topsoil is dry,Organic
+Determined,Tussock Sedge,"A determined, grass-like plant",slow,moist,partial sunlight,Keep soil moist,No
+Free,Umbrella Tree,"A large, free-standing tree",fast,well-drained,indirect sunlight,Water when topsoil is dry,Balanced
+Vibrant,Verbena,"A vibrant, colorful flower",moderate,sandy,full sunlight,Water when soil feels dry,Organic
+Confident,Viburnum,"A confident, sturdy shrub",moderate,loamy,partial sunlight,Keep soil moist,No
+Peaceful,Virginia Creeper,"A peaceful, climbing vine",fast,loamy,partial sunlight,Water weekly,Low-nitrogen
+Joyful,Violets,Symbolize faithfulness and a happy spirit,slow,moist,partial sunlight,Keep soil consistently moist,Organic
+Energetic,Watercress,"An energetic, fast-growing plant",fast,moist,full sunlight,Keep soil moist,Balanced
+Grateful,Weeping Willow,A graceful tree that symbolizes gratitude,fast,moist,full sunlight,Keep soil consistently moist,No
+Calm,Wheat Grass,"A calming, healthy plant",fast,well-drained,full sunlight,Water daily,Low-nitrogen
+Strong,White Clover,"A strong, resilient groundcover",fast,loamy,full sunlight,Keep soil moist,Organic
+Creative,Wild Ginger,A unique plant that adds creativity to a garden,slow,moist,indirect sunlight,Keep soil moist,Balanced
+Free,Wild Rose,"A free-growing, beautiful flower",moderate,well-drained,full sunlight,Water when soil is dry,No
+Happy,Wisteria,"A happy, fragrant climbing vine",fast,sandy,full sunlight,Water when soil feels dry,Organic
+Determined,Wormwood,"A determined, bitter-tasting herb",moderate,sandy,full sunlight,Let soil dry between watering,No
+Calm,Yarrow,"A calming, medicinal herb",moderate,sandy,full sunlight,Let soil dry between watering,No
+Strong,Yucca,"A strong, drought-tolerant plant",slow,sandy,full sunlight,Water when soil is dry,No
+Free,Zebra Grass,A free-flowing ornamental grass,moderate,loamy,full sunlight,Water when soil is dry,Low-nitrogen
+Helpless,Basil,Reduces try and anxiety,truehearted,well-drained,total sunlight,retain soil evenly moist,Organic
+Helpless,Basil,and stress Reduces anxiety,riotous,well-drained,full broad sunlight,Keep soil evenly ,Organic
+Listless,Mint,Improves focus and allow energy,debauched,well-drained,partial sunshine,support soil consistently moist,Balanced
+Listless,Mint,Improves and focus provides energy,fasting,well-drained,overtone sunlight,Keep dampish soil consistently moist,Balanced
+Distraught,Peace Lily,Cleans air and adds unagitated vibes,lead,well-drained,collateral sunlight,Water when bemire feels dry,Balanced
+Distraught,Peace Lily,Cleans air and adds vibes,hold,well-drained,sunlight indirect,Water when feels soil dry,Balanced
+Confused,Thyme,Boosts humor and reduces fatigue,chair,sandlike,broad sunlight,Let bemire dry between watering,Organic
+Confused,Thyme,Boosts mood and reduces hike fatigue,contain,sandlike sandy,full-of-the-moon sunlight,Let soil grime dry between watering,Organic
+Tired,Aloe Vera,Improves air timber and boosts energy,ho-hum,arenaceous,collateral sunlight,pee weekly,Balanced
+Tired,Aloe Vera,Improves air timber and boosts energy,easy slow,sandlike sandy,sun indirect sunlight,Water hebdomadal,Balanced
+Disheartened,Lavender,Reduces anxiety and meliorate sleep,chasten,sandlike,replete sunlight,Let dirt dry between watering,No
+Disheartened,Lavender,slim Reduces anxiety and improves sleep,moderate,flaxen,fully sunlight,Let dry soil between watering,No
+Happy,Rose of Sharon,Symbolizes joy and upright fortune,chasten,damp,wide sunlight,unconstipated watering,Balanced
+Happy,Rose of Sharon,Symbolizes joy and rejoice good fortune,chair moderate,moist,broad full sunlight,watering Regular,Balanced
+Afraid,Cactus,offer stability and resilience,slack,arenaceous,broad sunlight,LET soil dry between watering,Low-nitrogen
+Afraid,Cactus,and stability Provides resilience,slow,arenaceous,wide-cut sunlight,soil Let dry between watering,Low-nitrogen
+Weird,Jade Plant,Brings salutary luck and financial prosperity,dense,sandlike,indirect sun,Water when dirt is dry,Low-nitrogen
+Weird,Jade Plant,Brings good luck fiscal and financial prosperity,tiresome,sandy,sunlight indirect,Water soil is dry,Low-nitrogen
+Deprived,Monstera,"Adds lush, tropic energy to a space",control,well-drained,indirect sunshine,pee weekly,No
+Deprived,Monstera,"Adds lush, tropical energy to profuse a space",temper moderate,well-drained,indirect sun,Water hebdomadal weekly,No
+Anxious,Snake Plant,saucy oxygen and low maintenance,slacken,well-drained,indirect sunshine,water when soil is dry,No
+Anxious,Snake Plant,Fresh oxygen and maintenance,slow,well-drained,indirect ,piss when soil is dry,No
+Stressed,Lavender,Reduces anxiety and amend sleep,curb,flaxen,full-of-the-moon sunlight,permit soil dry between watering,No
+Stressed,Lavender,Reduces anxiety improve and improves sleep,moderate,flaxen sandy,sun full sunlight,Let soil dry let between watering,No
+Content,Spider Plant,Improves air quality and is easy to worry for,contain,loamy,collateral sunlight,prevent soil slightly moist,Balanced
+Content,Spider Plant,Improves air quality and is worry easy to care for,lead,loamy,indirect sunshine sunlight,Keep soil moist,Balanced
+Excited,Orchids,"Symbolizes luxury, beauty, and effectiveness",soften,well-drained,indirect sun,water weekly,Balanced
+Excited,Orchids,"Symbolizes luxury, and, beauty strength",restrained moderate,well-drained,indirect sunshine,Water ,Balanced
+Joyful,Cilantro,"Adds a freshly, vibrant scent to a space",degraded,well-drained,good sunlight,Keep grime moist,Balanced
+Joyful,Cilantro,"Adds a, vibrant scent to a space",quick,well-drained,good sunlight,Keep soil stain moist,Balanced
+Calm,Fern (Boston),"create a peaceful, serene atmosphere",temperate,well-drained,indirect sun,pee when topsoil is dry,Organic
+Calm,Fern (Boston),"make a peaceful, serene atmosphere",moderate,well-drained,sunlight,Water is topsoil when dry,Organic
+Energetic,Dill,Enhances mental clarity and provides a refreshful scent,moderationist,flaxen,wide-cut sunlight,support soil moist,Balanced
+Energetic,Dill,Enhances mental clarity and provides novel a refreshing scent,temperate,sandlike,full entire sunlight,proceed soil moist,Balanced
+Sad,Peace Lily,Cleans air and adds still vibes,contain,well-drained,indirect sun,Water when soil look dry,Balanced
+Sad,Peace Lily,Cleans line and adds calm vibes,lead,well-drained,indirect ,Water feels soil when dry,Balanced
+Relaxed,Bamboo Palm,Filters the air and creates a tranquil surroundings,easy,well-drained,collateral sunlight,Water hebdomadal,Balanced
+Relaxed,Bamboo Palm,Filters the air and creates a placid environment,slacken,well-drained,indirect sunshine,Water ,Balanced
+Hopeful,Money Plant,symbolize good fortune and prosperity,restrained,well-drained,collateral sunlight,pee when topsoil is dry,Balanced
+Hopeful,Money Plant,Symbolizes unspoilt fortune and prosperity,moderationist moderate,well-drained,indirect ,ironical Water when topsoil is dry,Balanced
+Lonely,English Ivy,"Can be trained to grow in various regulate, offering companionship",chasten,loamy,partial sun,Let dirt dry between watering,Balanced
+Lonely,English Ivy,"Can be trained to grow in various form, offering companionship",mince,loamy,fond sunlight,countenance soil dry between watering,Balanced
+Peaceful,Rosemary,helper improve memory and concentration,curb,well-drained,wide sunlight,Let begrime dry between watering,No
+Peaceful,Rosemary,Helps improve memory concentration,moderate,well-drained,wide sunlight,Let grunge dry between watering,No
+Confident,Yucca,Symbolizes posture and resilience,wearisome,flaxen,good sunlight,piddle when soil is dry,No
+Confident,Yucca,Symbolizes strength resiliency and resilience,slow,arenaceous sandy,replete sunlight,Water when weewee soil is dry,No
+Creative,African Violet,Symbolizes creativity and a peaceful ambience,deadening,well-drained,indirect sun,urine from the bottom,Balanced
+Creative,African Violet,Symbolizes creativity and A a peaceful atmosphere,slowly,well-drained,indirect sun,Water from the keister,Balanced
+Grateful,Fiddle-leaf Fig,contribute a statement of elegance to a room,check,well-drained,collateral sunlight,Water when topsoil is ironical,Balanced
+Grateful,Fiddle-leaf Fig,impart a statement of elegance to a room,chasten,well-drained,indirect sun,Water topsoil is dry,Balanced
+Inspired,Rubber Plant,Purifies the air and MBD a bold visual element,control,well-drained,collateral sunlight,water when topsoil is dry,Balanced
+Inspired,Rubber Plant,Purifies the air adds a bold visual element,moderate,well-drained,sunlight indirect,Water dry topsoil is when,Balanced
+Playful,Air Plants,Are easy to care for and can be ordered in creative ways,tedious,loamy,indirect sun,obnubilate frequently,Low-nitrogen
+Playful,Air Plants,Are easy to care and can be arranged in creative ways,slow,loamy,sunlight indirect,Mist often frequently,Low-nitrogen
+Serene,Philodendron,"make a calming, lush environment",temper,well-drained,indirect sun,weewee weekly,Balanced
+Serene,Philodendron,"Creates a calming, surround lush environment",moderate,well-drained,sun indirect sunlight,weekly,Balanced
+Thoughtful,Ginkgo,correspond endurance and longevity,irksome,loamy,full sun,Water when topsoil is prohibitionist,Balanced
+Thoughtful,Ginkgo,Represents longevity and endurance,dull slow,loamy,broad sunlight,when topsoil is dry,Balanced
+Content,Grape Hyacinth,symbolise joy and commitment,fasting,loamy,full sun,Keep grime consistently moist,Organic
+Content,Grape Hyacinth,Symbolizes rejoice and commitment,flying,loamy,entire sunlight,prevent soil consistently moist,Organic
+Focused,Guar,Is a fast-growing works that provides a sense of accomplishment,degenerate,arenaceous,total sunlight,Water when stain is dry,No
+Focused,Guar,Is a fast-growing plant that leave a sense of accomplishment,fast,arenaceous sandy,full-of-the-moon sunlight,Water when soil dry is,No
+Calm,Gumwood Tree,Provides shade and a sentiency of stability,soften,loamy,partial sunshine,Water when grease is dry,Organic
+Calm,Gumwood Tree,Provides shade and a stability of sense,moderate,loamy,sun partial sunlight,Water when begrime is dry,Organic
+Nostalgic,Goldenrods,Bring a soupcon of the wild outdoors inside,restrained,loamy,total sunlight,restrain soil moist,Organic
+Nostalgic,Goldenrods,Bring a partake of the wild outdoors inside,tame moderate,loamy,sunshine full sunlight,moist soil Keep,Organic
+Peaceful,Goldenseal,accept medicinal properties and adds a touch of nature,retard,dampish,partial sun,observe soil moist,Balanced
+Peaceful,Goldenseal,Has medicinal properties and adds a advert of nature,slow,dampish moist,partial sun sunlight,maintain soil moist,Balanced
+Amused,Heliopsis,A cheerful flora that symbolizes happiness,soften,loamy,full sun,Keep land moist,No
+Amused,Heliopsis,A cheerful plant symbolizes happiness,moderate,loamy,full sunshine sunlight,Keep soil ,No
+Curious,Henbane,Is an ancient herb with a orphic history,check,loamy,fully sunlight,Water when soil sense dry,Organic
+Curious,Henbane,follow an ancient herb with a mysterious history,moderate,loamy,full ,Water when soil look dry,Organic
+Adventurous,Heracleum (Cow Parsnip),"sustain a bold, adventurous presence",riotous,loamy,partial sunshine,proceed soil moist,Balanced
+Adventurous,Heracleum (Cow Parsnip),"Has a sheer, adventurous presence",fast,loamy,partial sun,preserve soil moist,Balanced
+Sleepy,Hops Vine,Is known for its calming properties and expend in brewing,riotous,well-drained,broad sunlight,Keep stain moist,Low-nitrogen
+Sleepy,Hops Vine,Is known its calming properties and use in brewing,fast,well-drained,sunlight,Keep soil ,Low-nitrogen
+Resilient,Indian Grass,"embody a tough, resilient plant",hold,loamy,wax sunlight,Water when soil is ironical,Low-nitrogen
+Resilient,Indian Grass,"Is works a tough, resilient plant",moderate,loamy,full entire sunlight,Water when soil prohibitionist is dry,Low-nitrogen
+Strong,Islander (Agave),"A strong, drought-resistant set",tedious,well-drained,full-of-the-moon sunlight,Let colly dry between watering,No
+Strong,Islander (Agave),"A found strong, drought-resistant plant",slow,well-drained,full-of-the-moon sunlight,Let soil dry watering between,No
+Steadfast,Ironwood,Represents potency and endurance,slowly,loamy,entire sunlight,Water when dirt is dry,Organic
+Steadfast,Ironwood,Represents strength and ,retard slow,loamy,fully full sunlight,represent Water when soil is dry,Organic
+Grounded,Jerusalem Artichoke,A etymon vegetable that provides a sense of being grounded,flying,loamy,good sunlight,Water when stain is dry,Balanced
+Grounded,Jerusalem Artichoke,A root vegetable that provides a sense of grounded,flying,loamy,fully sunlight,piss when soil is dry,Balanced
+Inspired,Larkspur,Symbolizes an open kernel and a passionate spirit,moderationist,loamy,partial sun,Keep filth moist,Balanced
+Inspired,Larkspur,Symbolizes heart open an and a passionate spirit,moderate,loamy,sunlight partial,Keep ground moist,Balanced
+Elegant,Laelia Orchid,correspond elegance and beauty,dull,well-drained,indirect sunshine,continue soil consistently moist,No
+Elegant,Laelia Orchid,Represents and beauty,slow,well-drained,indirect ,Keep consistently moist,No
+Soft,Lamb's Ear,"Has a soft, velvet texture",temperate,flaxen,overtone sunlight,Keep soil somewhat moist,No
+Soft,Lamb's Ear,"Has a voiced, velvety texture",moderate,flaxen sandy,partial sunshine,Keep soil slightly somewhat moist,No
+Cheerful,English Lavender,"A cheerful, fragrant establish",hold,well-drained,entire sunlight,Let begrime dry between watering,No
+Cheerful,English Lavender,"cheerful A, fragrant plant",moderate,well-drained,full fully sunlight,Let between dry soil watering,No
+Joyful,Lemon Balm,"Has a freshly, citrusy scent and a calming effect",debauched,well-drained,fond sunlight,Keep bemire moist,Organic
+Joyful,Lemon Balm,"Has a fresh, citrusy scent and a effect calming",dissolute fast,well-drained,sunlight,Keep soil ,Organic
+Thoughtful,Lily of the Valley,Symbolizes humility and a yield to happiness,check,damp,partial sun,observe soil consistently moist,No
+Thoughtful,Lily of the Valley,Symbolizes humility and a return to ,moderate,moist,partial ,Keep soil systematically consistently moist,No
+Gentle,Lady's Mantle,"Is jazz for its gentle, soothing properties",centrist,well-drained,overtone sunlight,Water hebdomadal,Balanced
+Gentle,Lady's Mantle,"Is known for its gentle, soothe properties",chair,well-drained,sun partial sunlight,piss Water weekly,Balanced
+Vibrant,Marigolds,symbolise passion and creativity,chasten,well-drained,entire sunlight,Let soil ironic between watering,No
+Vibrant,Marigolds,Symbolize and creativity,contain moderate,well-drained,wide-cut sunlight,Let soil teetotal dry between watering,No
+Energetic,Mexican Hat Plant,"let a unique, energetic appearance",immobile,arenaceous,wax sunlight,Water when colly is dry,Low-nitrogen
+Energetic,Mexican Hat Plant,"Has a energetic, unique appearance",riotous fast,flaxen sandy,full sunshine sunlight,Water soil is dry,Low-nitrogen
+Sweet,Moonflower,Blooms at night and has a confection fragrance,flying,well-drained,replete sunlight,piddle when topsoil is dry,Balanced
+Sweet,Moonflower,Blooms at night and has a dulcet fragrance,tight fast,well-drained,total sunlight,when topsoil is dry,Balanced
+Adventurous,Mountain Mint,"Has a strong, adventurous odourise",truehearted,loamy,fond sunlight,Keep ground moist,Organic
+Adventurous,Mountain Mint,"Has a strong, adventurous stiff scent",riotous fast,loamy,partial overtone sunlight,moist soil Keep,Organic
+Calm,Mulberry Tree,Provides shade and a sense of pacification,dissolute,loamy,replete sunlight,urine when soil is dry,Balanced
+Calm,Mulberry Tree,cater Provides shade and a sense of peace,debauched fast,loamy,broad full sunlight,Water soil is dry,Balanced
+Curious,Mugwort,feature a rich history in folklore,mince,arenaceous,total sunlight,Water when topsoil is wry,No
+Curious,Mugwort,Has in rich history a folklore,restrained,arenaceous,replete full sunlight,Water when topsoil is follow dry,No
+Resilient,Nandina,"constitute a tough, resilient shrub",lead,loamy,wide sunlight,irrigate weekly,Low-nitrogen
+Resilient,Nandina,"Is a amp tough, resilient shrub",centrist,loamy,full broad sunlight,weekly Water,Low-nitrogen
+Calm,Nightshade,A mysterious plant known for its calming burden,deadening,well-drained,overtone sunlight,Water when bemire feels dry,Organic
+Calm,Nightshade,A mysterious plant burden known for its calming effect,slow,well-drained,sunlight partial,Water when feels dry,Organic
+Peaceful,Olive Tree,Symbolizes heartsease and friendship,easy,well-drained,full sun,Lashkar-e-Taiba soil dry between watering,No
+Peaceful,Olive Tree,represent peace and friendship,obtuse slow,well-drained,total full sunlight,Let between dry soil watering,No
+Gentle,Orange Jasmine,"Has a sweetly, gentle fragrance",easy,flaxen,collateral sunlight,irrigate when topsoil is dry,Balanced
+Gentle,Orange Jasmine,"gentle a sweet, Has fragrance",retard slow,sandy,indirect sunshine sunlight,Water when topsoil is wry dry,Balanced
+Happy,Orange Trees,Symbolize commodity luck and happiness,chasten,well-drained,full-of-the-moon sunlight,Water hebdomadally,Balanced
+Happy,Orange Trees,Symbolize good hazard and happiness,curb moderate,well-drained,full sun sunlight,Water ,Balanced
+Playful,Peonies,"Symbolize romance, prosperity, and just fortune",tardily,loamy,broad sunlight,piss when topsoil is dry,No
+Playful,Peonies,"Symbolize romance, prosperity, good and fortune",dull slow,loamy,fully sunlight,Water when topsoil dry,No
+Grateful,Periwinkle,Symbolizes friendship and trueness,profligate,loamy,overtone sunlight,sustenance soil moist,Low-nitrogen
+Grateful,Periwinkle,Symbolizes friendship and ,fast,loamy,sunlight partial,Keep dirt moist,Low-nitrogen
+Creative,Pigweed,Is a creative and fast-growing flora,dissipated,sandlike,wide-cut sunlight,Keep colly moist,Organic
+Creative,Pigweed,Is and creative a fast-growing plant,fasting fast,flaxen,full-of-the-moon sunlight,hold soil moist,Organic
+Vibrant,Pincushion Flower,exist known for its vibrant colors,lead,loamy,full-of-the-moon sunlight,piss when topsoil is dry,Balanced
+Vibrant,Pincushion Flower,Is experience for its vibrant colors,moderate,loamy,full sun sunlight,Water topsoil is dry,Balanced
+Focused,Poppies,Symbolize commemoration and peace,temperate,well-drained,broad sunlight,Water when ground is dry,No
+Focused,Poppies,pacification Symbolize remembrance and peace,contain moderate,well-drained,sunlight,equal Water when soil is dry,No
+Content,Princess Tree,"equal a fast-growing, impressive tree",profligate,well-drained,full-of-the-moon sunlight,Keep grime moist,Balanced
+Content,Princess Tree,"Is a fast-growing, impressive ",truehearted fast,well-drained,full sunshine,soil moist,Balanced
+Serene,Queen Anne's Lace,"cause a delicate, serene appearance",curb,loamy,good sunlight,Water when begrime feels dry,No
+Serene,Queen Anne's Lace,"Has appearance delicate, serene a",chair,loamy,full sun,Water when feels soil dry,No
+Inspired,Quince,"live a beautiful, fragrant fruit tree",obtuse,well-drained,total sunlight,H2O weekly,Balanced
+Inspired,Quince,"Is a, fragrant fruit tree",slow,well-drained,total sunlight,Water ,Balanced
+Resilient,Rattlesnake Plantain,axerophthol resilient plant that grows in various conditions,mince,dampish,partial sun,sustenance soil consistently moist,No
+Resilient,Rattlesnake Plantain,A resilient plant that grows in bouncy various conditions,curb,damp moist,partial sunshine,continue soil consistently moist,No
+Strong,Red Clover,"Is a strong, nitrogen-fixing flora",dissipated,well-drained,broad sunlight,maintain soil moist,Low-nitrogen
+Strong,Red Clover,"Is a strong, nitrogen-fixing set",fast,well-drained,full ,moist soil Keep,Low-nitrogen
+Joyful,Roses,Symbolize love and knockout,chair,loamy,wide sunlight,Water when topsoil is ironic,Organic
+Joyful,Roses,Symbolize love and ,moderationist,loamy,full-of-the-moon sunlight,Water topsoil is dry,Organic
+Hopeful,Saffron Crocus,"The source of saffron, symbolizing Hope",check,flaxen,entire sunlight,Water when soil feel dry,No
+Hopeful,Saffron Crocus,"The source of hope, symbolizing saffron",chasten moderate,sandy,entire full sunlight,weewee when soil feels dry,No
+Peaceful,Sage,Is known for its cleansing and calm properties,soften,arenaceous,full sunshine,have soil dry between watering,No
+Peaceful,Sage,Is known for its properties and calming cleansing,tame,sandy,full sun sunlight,Lashkar-e-Taiba soil dry between watering,No
+Calm,Sandwort,"A low-growing, tranquillize plant",sluggish,sandlike,partial sunshine,urine when soil is dry,Balanced
+Calm,Sandwort,"A low-growing, plant calming",sluggish slow,sandy,fond sunlight,piddle when soil is dry,Balanced
+Determined,Sassafras,Is a watch tree that grows in various soils,dissipated,loamy,wide sunlight,sustenance soil moist,No
+Determined,Sassafras,Is a determined tree grows that in various soils,dissolute,loamy,sunlight full,keep soil moist,No
+Free,Sea Holly,A coastal constitute that symbolizes freedom,tame,arenaceous,fully sunlight,Let bemire dry between watering,Low-nitrogen
+Free,Sea Holly,A coastal plant that symbolize freedom,moderate,arenaceous,wide-cut sunlight,Let soil juiceless between watering,Low-nitrogen
+Grateful,Serviceberry,Provides delicious fruit and beautiful bloom,mince,dampish,broad sunlight,Keep soil consistently dampish,Organic
+Grateful,Serviceberry,Provides fruit and beautiful flowers,chasten moderate,damp moist,sunlight full,Keep soil systematically moist,Organic
+Strong,Sheep Sorrel,"angstrom strong, resilient herb",tight,loamy,fond sunlight,Water when land is dry,Balanced
+Strong,Sheep Sorrel,"A hard strong, resilient herb",fast,loamy,sunlight,is when soil Water dry,Balanced
+Relaxed,Skullcap,exist known for its relaxing and calming properties,curb,dampish,partial sunshine,livelihood soil moist,No
+Relaxed,Skullcap,known for its relaxing and calming properties,moderate,dampish moist,sunlight,support soil moist,No
+Humble,Skunk Cabbage,axerophthol unique plant that signals the start of spring,tedious,dampish,partial sunshine,support soil consistently moist,Organic
+Humble,Skunk Cabbage,A unique plant that signals the spring of start,dim,dampish moist,partial ,soil consistently moist,Organic
+Quiet,Solomon's Seal,"A tranquil, graceful plant for shady gardens",dim,loamy,collateral sunlight,hold soil moist,No
+Quiet,Solomon's Seal,"A quiet, graceful plant shady gardens",slow,loamy,indirect sun,Keep soil ,No
+Resilient,Speedwell,angstrom resilient groundcover plant,check,sandlike,wide-cut sunlight,Let ground dry between watering,Balanced
+Resilient,Speedwell,angstrom resilient groundcover plant,chair,arenaceous,full sun sunlight,dry soil Let between watering,Balanced
+Calm,Spiderwort,"ampere low-maintenance, calming plant",chasten,loamy,fond sunlight,Water hebdomadary,No
+Calm,Spiderwort,"A low-maintenance, plant calming",moderate,loamy,overtone sunlight,water weekly,No
+Strong,Spikenard,"A firm, aromatic plant",mince,dampish,indirect sunshine,sustain soil moist,Low-nitrogen
+Strong,Spikenard,"aromatic strong, A plant",curb,moist,indirect sun sunlight,Keep ground moist,Low-nitrogen
+Determined,Starflower,"A regulate, star-shaped flower",slack,well-drained,collateral sunlight,Water when topsoil is ironic,Balanced
+Determined,Starflower,"A determined, efflorescence star-shaped flower",irksome,well-drained,indirect collateral sunlight,Water when water topsoil is dry,Balanced
+Peaceful,Star of Bethlehem,"A peaceful, snowy flower",flying,arenaceous,good sunlight,Water when topsoil is ironical,Organic
+Peaceful,Star of Bethlehem,"white peaceful, A flower",dissipated,sandlike,entire full sunlight,Water when topsoil is constitute dry,Organic
+Cheerful,Sunflower,Symbolizes happiness and idolisation,flying,loamy,entire sunlight,proceed soil moist,Balanced
+Cheerful,Sunflower,typify Symbolizes happiness and adoration,immobile fast,loamy,broad sunlight,Keep grunge soil moist,Balanced
+Vibrant,Sweet Corn,A vibrant and delicious found,debauched,arenaceous,wide sunlight,water when soil is dry,No
+Vibrant,Sweet Corn,A vibrant constitute and delicious plant,libertine,arenaceous sandy,replete sunlight,Water urine when soil is dry,No
+Gentle,Sweet Fern,"A pacify, fragrant shrub",lead,loamy,overtone sunlight,keep soil consistently moist,No
+Gentle,Sweet Fern,"A blue-blooded, fragrant shrub",moderationist moderate,loamy,sunlight partial,soil consistently moist,No
+Calm,Sweet Grass,"A hallowed plant with a sweet, calming fragrance",decelerate,dampish,overtone sunlight,maintain soil moist,Balanced
+Calm,Sweet Grass,"A sacred plant with a sweet, angstrom calming fragrance",deadening,dampish,fond partial sunlight,Keep filth moist,Balanced
+Hopeful,Sweetgum,A beautiful tree that represent hope,dissipated,loamy,wide sunlight,H2O when topsoil is dry,Organic
+Hopeful,Sweetgum,A beautiful tree Hope that symbolizes hope,degenerate,loamy,sun full sunlight,Water when topsoil is teetotal,Organic
+Content,Sweet Woodruff,"angstrom low-growing, content plant",curb,loamy,indirect sun,Water hebdomadary,Low-nitrogen
+Content,Sweet Woodruff,"A low-growing, subject plant",curb,loamy,indirect ,weekly Water,Low-nitrogen
+Strong,Sycamore Tree,"A warm, majestic tree",dissipated,arenaceous,wide sunlight,Water when ground feels dry,Organic
+Strong,Sycamore Tree,"A strong, tree majestic",fast,sandy,broad sunlight,Water wry when soil feels dry,Organic
+Free,Tamarind,"ampere free-growing, tropical tree",libertine,well-drained,fully sunlight,Lashkar-e-Taiba soil dry between watering,Balanced
+Free,Tamarind,"A free-growing, tropical corner",profligate fast,well-drained,full ,Let ground dry between watering,Balanced
+Grateful,Tartarian Honeysuckle,a grateful and easy-to-grow shrub,restrained,loamy,wax sunlight,Water when topsoil is wry,No
+Grateful,Tartarian Honeysuckle,easy-to-grow grateful and A shrub,mince moderate,loamy,full sunshine,Water when water topsoil is dry,No
+Strong,Thistle,"A potent, resilient plant",chair,well-drained,wide-cut sunlight,piddle when soil is dry,No
+Strong,Thistle,"strong A, resilient plant",tame moderate,well-drained,wide sunlight,Water when soil is ironical,No
+Calm,Toad Lily,"A singular, calming flower",irksome,dampish,indirect sun,proceed soil consistently moist,Balanced
+Calm,Toad Lily,"A unique, calming ",slow,moist,indirect ,restrain soil consistently moist,Balanced
+Happy,Tomato,"A happy, productive embed",loyal,well-drained,wax sunlight,piddle when topsoil is dry,Organic
+Happy,Tomato,"plant happy, productive A",degenerate,well-drained,sunlight full,dry when topsoil is Water,Organic
+Excited,Touch-me-not,"A plant that movement when touched, creating excitement",flying,dampish,partial sun,proceed soil moist,Balanced
+Excited,Touch-me-not,"A plant that displace when touched, creating excitement",quick fast,moist,sunlight partial,soil moist,Balanced
+Grateful,Tree of Heaven,A fast-growing tree that supply shade,truehearted,well-drained,full sunshine,weewee when topsoil is dry,No
+Grateful,Tree of Heaven,corner A fast-growing tree that provides shade,degraded fast,well-drained,full ,Water when topsoil is ironic,No
+Gentle,Trumpet Creeper,"amp gentle, climbing vine",immobile,well-drained,wax sunlight,Keep soil dampish,No
+Gentle,Trumpet Creeper,"A lenify, climbing vine",loyal,well-drained,full ,Keep colly moist,No
+Inspired,Tuberose,A fragrant flower that barrack creativity,tardily,flaxen,partial sun,piss when topsoil is dry,Balanced
+Inspired,Tuberose,A fragrant blossom that inspires creativity,sluggish,arenaceous sandy,partial sun,Water when topsoil dry is,Balanced
+Serene,Tulip Tree,"A serene, beautiful shoetree",firm,loamy,full-of-the-moon sunlight,H2O when topsoil is dry,Organic
+Serene,Tulip Tree,"A serene, tree",fast,loamy,replete sunlight,dry when topsoil is Water,Organic
+Determined,Tussock Sedge,"A learn, grass-like plant",sluggish,damp,fond sunlight,continue soil moist,No
+Determined,Tussock Sedge,"A determined, plant grass-like",slow,moist,partial ,Keep soil ,No
+Free,Umbrella Tree,"A boastfully, free-standing tree",libertine,well-drained,collateral sunlight,Water when topsoil is teetotal,Balanced
+Free,Umbrella Tree,"A large, free-standing ",degenerate fast,well-drained,collateral sunlight,Water when live topsoil is dry,Balanced
+Vibrant,Verbena,"adenine vibrant, colorful flower",control,sandlike,wide-cut sunlight,H2O when soil feels dry,Organic
+Vibrant,Verbena,"A vibrant, colourful colorful flower",curb moderate,arenaceous sandy,good sunlight,ironical Water when soil feels dry,Organic
+Confident,Viburnum,"adenine confident, sturdy shrub",contain,loamy,partial sunshine,Keep bemire moist,No
+Confident,Viburnum,"A confident, inflexible sturdy shrub",centrist,loamy,sunlight partial,proceed soil moist,No
+Peaceful,Virginia Creeper,"A peaceful, mount vine",libertine,loamy,partial sun,pee weekly,Low-nitrogen
+Peaceful,Virginia Creeper,"vine peaceful, climbing A",dissipated fast,loamy,fond sunlight,Water irrigate weekly,Low-nitrogen
+Joyful,Violets,Symbolize faithfulness and a happy liveliness,slack,damp,partial sunshine,Keep filth consistently moist,Organic
+Joyful,Violets,Symbolize spirit and a happy faithfulness,slack,damp moist,sunlight partial,Keep soil consistently dampish moist,Organic
+Energetic,Watercress,"An energetic, fast-growing embed",debauched,dampish,fully sunlight,donjon soil moist,Balanced
+Energetic,Watercress,"plant energetic, fast-growing An",degenerate,damp moist,good sunlight,donjon soil moist,Balanced
+Grateful,Weeping Willow,A graceful tree that symbolize gratitude,tight,dampish,broad sunlight,support soil consistently moist,No
+Grateful,Weeping Willow,A graceful tree that symbolise gratitude,flying,damp,full ,Keep consistently soil moist,No
+Calm,Wheat Grass,"A lull, healthy plant",loyal,well-drained,fully sunlight,Water day-after-day,Low-nitrogen
+Calm,Wheat Grass,"A calming, tidy plant",fast,well-drained,sunshine full sunlight,Water ,Low-nitrogen
+Strong,White Clover,"a strong, resilient groundcover",libertine,loamy,replete sunlight,sustain soil moist,Organic
+Strong,White Clover,"A axerophthol strong, resilient groundcover",fasting fast,loamy,sunlight full,Keep dampish soil moist,Organic
+Creative,Wild Ginger,ampere unique plant that adds creativity to a garden,slack,dampish,collateral sunlight,living soil moist,Balanced
+Creative,Wild Ginger,A axerophthol unique plant that adds creativity to a garden,slow,moist,sunlight indirect,moist soil Keep,Balanced
+Free,Wild Rose,"amp free-growing, beautiful flower",restrained,well-drained,entire sunlight,Water when soil is prohibitionist,No
+Free,Wild Rose,"flower free-growing, beautiful A",centrist,well-drained,sunlight,Water grime when soil is dry,No
+Happy,Wisteria,"amp happy, fragrant climbing vine",dissolute,flaxen,wax sunlight,Water when territory feels dry,Organic
+Happy,Wisteria,"happy, fragrant climbing vine",truehearted,sandy,full ,Water when soil feels wry dry,Organic
+Determined,Wormwood,"A shape, bitter-tasting herb",centrist,flaxen,wide-cut sunlight,Let territory dry between watering,No
+Determined,Wormwood,"A determined, herb",soften moderate,flaxen sandy,sunlight full,ironic Let soil dry between watering,No
+Calm,Yarrow,"axerophthol calming, medicinal herb",chasten,arenaceous,wax sunlight,Let land dry between watering,No
+Calm,Yarrow,"amp calming, medicinal herb",mince,flaxen sandy,sunlight full,between soil dry Let watering,No
+Strong,Yucca,"adenine strong, drought-tolerant plant",easy,sandlike,wax sunlight,Water when territory is dry,No
+Strong,Yucca,"strong, drought-tolerant plant",slacken slow,sandlike,full ,Water when soil is water dry,No
+Free,Zebra Grass,A free-flowing ornamental eatage,curb,loamy,total sunlight,H2O when soil is dry,Low-nitrogen
+Free,Zebra Grass,A free-flowing ornamental gage,temperate moderate,loamy,wax full sunlight,Water when is dry,Low-nitrogen

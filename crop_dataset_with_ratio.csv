@@ -1,0 +1,8 @@
+City_Town,Pincode,District,SoilType,MainCrop,RecommendedIntercrop,Season,Intercrop_Ratio,Cropping_System,Soil_Water_Level,Irrigation_Rule,Farmer_Message
+Vriddhachalam H.O,606001.0,Cuddalore,Alluvial/Red Soil,c,Blackgram/Redgram,Monsoon/Summer,04:01,,,,
+,,,,,,,,Paddy/Groundnut & Blackgram/Redgram,Paddy: wet with shallow water; Pulses/Groundnut: moist only,Maintain shallow water for paddy and drain excess water from pulses/groundnut,"Keep shallow water for paddy; pulses and groundnut should be moist, never flooded"
+,,,,,,,,Paddy & Blackgram,Wet soil with very shallow standing water (2–3 cm),Avoid deep flooding; drain excess water,"Keep paddy wet, but do not flood—blackgram will suffer"
+,,,,,,,,Cotton & Blackgram,"Moist soil, no standing water",Irrigate once in 7–10 days; avoid waterlogging,Soil should be moist; standing water damages both crops
+,,,,,,,,Tea/Coffee & Cardamom/Banana,Always moist soil; never dry or waterlogged,Frequent light irrigation with good drainage,Soil should stay moist every day; excess water must drain fast
+,,,,,,,,Coconut & Pulses,Wet around coconut basin; moist soil for pulses,Water coconut basin well; avoid flooding pulses,"Water coconut well, but keep pulses only moist"
+,,,,,,,,Groundnut & Redgram,"Moist soil, no standing water",Irrigate once in 6–7 days; avoid waterlogging,"Soil should be wet, not muddy; standing water is harmful"
